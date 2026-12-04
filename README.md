@@ -111,4 +111,4 @@ Modélisation et simulation de processus de dégradation des milieux forestiers.
 
 ## Évolution du portfolio
 
-Ce portfolio présente une sélection de mes réalisations universitaires et personnelles. Il sera progressivement enrichi au fil de mes projets et de mes expériences professionnelles.
+Ce portfolio présente une sélection de mes réalisations universitaires et personnelles. Il sera progressivement enrichi au fil de mes projets et de mes expériences professionnelles. 
